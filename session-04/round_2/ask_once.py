@@ -11,7 +11,7 @@ from openai import OpenAI
 
 # Read the key, the address and the model name from the nearest .env file.
 # None of the three appears in this file.
-load_dotenv()
+load_dotenv('.env')
 client = OpenAI(
     base_url=os.environ["LLM_BASE_URL"],
     api_key=os.environ["LLM_API_KEY"],
