@@ -21,9 +21,11 @@ QUESTIONS = [
 
 for question in QUESTIONS:
     print(f"\nQ: {question}")
+    count = 0
     try:
         answer = ask(question)
         print(f"A: {answer}")
+        sleep(2)
         
 
     except PracticeAPIError as error:
